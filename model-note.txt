@@ -1,0 +1,31 @@
+,
+    "editor.fontSize": 14,
+    "m365copilot.models.custom": [
+        { "tone": "Claude_Opus", "name": "Claude Opus 5.5" },
+        { "tone": "Claude_Sonnet", "name": "Claude Sonnet 5.5" }
+    ],
+    "m365copilot.editor.codeActions": true,
+
+    "m365copilot.editor.model": "m365-copilot-auto",
+
+    "m365copilot.context.autoRetrieve": true,
+
+    "m365copilot.context.maxChars": 8000,
+
+    "m365copilot.tools.includeEditorTools": true,
+
+    "m365copilot.tools.duplicates": "preferEditor",
+
+    "m365copilot.tools.maxAdvertised": 40,
+
+    "m365copilot.subagents.enabled": true,
+
+    "m365copilot.subagents.maxConcurrent": 3,
+
+    "m365copilot.subagents.maxSteps": 6,
+
+    "m365copilot.subagents.model": "m365-copilot-auto",
+
+    "m365copilot.terminal.captureOutput": true,
+
+    "m365copilot.autoCommit.mode": "confirm"
